@@ -1,0 +1,6 @@
+/target/
+**/*.rs.bk
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

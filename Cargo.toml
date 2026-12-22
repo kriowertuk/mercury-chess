@@ -1,0 +1,16 @@
+[package]
+name = "mercury-chess"
+version = "0.3.0"
+edition = "2021"
+
+[dependencies]
+bevy = "0.15"
+rand = "0.8"
+shakmaty = "0.27"
+cpal = "0.15"
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
