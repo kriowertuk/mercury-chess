@@ -2,9 +2,7 @@
 
 3D-шахматы по локальной сети на Rust и Bevy с шейдерами жидкой ртути и вязкой смолы, проверкой правил через shakmaty и процедурным синтезом звука на cpal.
 
-![Rust](https://shields.io)
-![Bevy](https://shields.io)
-![LAN](https://shields.io)
+**Rust 2021** • **Bevy 0.15** • **LAN Multiplayer (UDP + TCP)** • **Procedural Audio (cpal)**
 
 ![Gameplay Screenshot](assets/screenshot.png)
 
